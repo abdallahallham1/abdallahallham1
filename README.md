@@ -2,6 +2,18 @@
   <img src="profile-banner.svg" width="100%" alt="Abdullah Al Lahham — Cybersecurity Portfolio" />
 </div>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2600&pause=850&color=F87171&center=true&vCenter=true&width=850&lines=Cybersecurity+Student;Networking+%7C+Windows+%26+Linux+Labs;Packet+Analysis+%7C+Security+Research;Building+SOC+%2F+Blue+Team+Foundations" alt="Animated typing introduction" />
+</p>
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-abdallahallham1-181717?style=for-the-badge&logo=github)](https://github.com/abdallahallham1)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Cybersecurity-991b1b?style=for-the-badge&logo=github)](https://github.com/abdallahallham1?tab=repositories)
+
+</div>
+
+
 # Hi, I'm Abdallah Al Lahham
 
 ### Cybersecurity Student | Networking | Security Operations Foundations
