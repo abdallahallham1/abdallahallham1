@@ -1,125 +1,89 @@
-<div align="center">
-  <img src="profile-banner.png" width="100%" />
-</div>
+# Hi, I'm Abdallah Al Lahham
 
-<br/>
+### Cybersecurity Student | Networking | Security Operations Foundations
 
-# 👋 Hi, I'm Abdallah Al Lahham
+I'm a third-year student at the **Syrian Virtual University** building practical skills in computer networking, operating systems, and cybersecurity.
 
-### Cybersecurity Student | Networking | Programming | Red Team Fundamentals
-
-I'm a third-year student at the **Syrian Virtual University**, passionate about understanding how computers, networks, and security systems work.
-
-Currently building a strong technical foundation in **Computer Networking, Operating Systems, Programming, and Cybersecurity**, with a focus on hands-on learning, practical labs, and continuous improvement.
-
-My approach is simple: **Understand the fundamentals. Practice what you learn. Build real skills.**
+I learn by combining structured study with hands-on labs, careful technical analysis, and clear documentation. I am currently completing practical Red Team training while building the networking and system-administration foundations needed to progress toward **SOC / Blue Team** work.
 
 ---
 
-## 🎓 Education & Learning
+## Education & Learning
 
 - **Syrian Virtual University** — Third-year student.
 - **Cyberpedia** — Cybersecurity learning program.
-- **Current Learning Path:** Networking, Operating Systems, and Red Team Fundamentals.
+- **Current learning path** — Networking, Windows and Linux fundamentals, authorized security labs, and security operations foundations.
 
-## 🧠 Technical Knowledge
+## Technical Foundations
 
-### 🌐 Networking
-- OSI Model & TCP/IP Architecture
-- IPv4 & IPv6 Addressing
-- TCP & UDP Protocols
-- DNS & DNS Records
-- DHCP & DORA Process
-- MAC Addressing & ARP
-- Wireless Networking Fundamentals
-- IEEE 802.11 Authentication & Association
-- Wi-Fi Beacon Frames & Four-Way Handshake
+### Networking
+- OSI and TCP/IP models
+- IPv4, IPv6, MAC addressing, and ARP
+- TCP and UDP fundamentals
+- DNS, DNS records, DHCP, and the DORA process
+- Wireless networking, 802.11 authentication and association
+- Wireshark packet inspection
 
-### 🛡️ Cybersecurity
-- CIA Triad
-- Symmetric & Asymmetric Encryption
-- Public & Private Key Cryptography
-- Basic GPG Encryption Concepts
-- Red Team & Blue Team Fundamentals
-- OSINT Fundamentals
+### Cybersecurity
+- CIA triad and basic security principles
+- Symmetric and asymmetric cryptography
+- GPG encryption fundamentals
+- OSINT and information gathering
+- Vulnerability identification in controlled labs
+- Red Team and Blue Team fundamentals
 
-### 💻 Programming & Computer Science
-- **C#:** Programming Fundamentals & Academic Projects
-- **Python:** Programming Fundamentals
-- **OOP in C# :** Object-Oriented Programming
-- **Data Structures & Algorithms in C++ :**
-  - Stack & Queue
-  - Linked Lists
-  - Trees
-  - Recursion
-  - Time Complexity Analysis
+### Operating Systems & Programming
+- Windows and Kali Linux fundamentals
+- Linux and Windows command-line use
+- C# programming fundamentals and OOP practice
+- Python programming fundamentals
+- C++ data structures and algorithms: stacks, queues, linked lists, trees, recursion, and time complexity
 
-### 🖥️ Operating Systems
-- Windows Fundamentals
-- Kali Linux Fundamentals
-- Linux Command Line
-- Windows Command Line
-- Basic System Administration Concepts
+## Tools Used in Practical Labs
 
----
-
-## 🔧 Security Tools I'm Exploring
-
-| Tool | Main Purpose |
+| Tool | Purpose |
 |---|---|
-| Nmap | Network Scanning & Discovery |
-| Wireshark | Network Traffic Analysis |
-| theHarvester | OSINT & Information Gathering |
-| Shodan | Internet-Connected Device Discovery |
-| SpiderFoot | Automated OSINT |
-| Maltego | Link Analysis & Information Gathering |
+| Nmap | Host discovery and service enumeration |
+| Wireshark | Network traffic and packet analysis |
+| Metasploit Framework | Authorized exploitation labs |
+| MSFVenom | Payload-generation lab exercises |
+| Maltego | OSINT relationship mapping |
+| Shodan | Search of publicly indexed internet-facing services |
+| Kali Linux | Security testing environment |
 
-*Currently developing practical experience with these tools through structured learning and authorized labs.*
-
----
-
-## 🧪 Hands-on Experience & Projects
-
-- **C Programming Projects** — Academic programming exercises and implementations.
-- **Wireshark** — Networking exercises, packet inspection, and traffic analysis.
-- **TryHackMe** — Completed an authorized MAC Spoofing simulation in the *What is Networking?* room.
-- **Networking Fundamentals Portfolio** — Building a technical knowledge base documenting networking concepts, practical exercises, and security observations.
+*These tools are used for learning and authorized lab exercises. Listed tools do not imply professional work experience.*
 
 ---
 
-## 🎯 Current Focus
+## Hands-on Projects
 
-- Strengthening Computer Networking fundamentals.
-- Improving Linux and Windows command-line proficiency.
-- Developing practical network analysis skills using Wireshark.
-- Learning Nmap and network reconnaissance techniques.
-- Exploring Red Team and Blue Team methodologies.
-- Building practical cybersecurity projects and documenting technical findings.
+| Project | Focus | Status |
+|---|---|---|
+| [Windows 11 Security Assessment & Privilege Escalation Research](https://github.com/abdallahallham1/windows11-security-assessment-lab) | Meterpreter session analysis, UAC configuration, and privilege-boundary research | Initial access and token analysis completed; LPE research ongoing |
+| [Metasploitable 2 – vsftpd 2.3.4 Lab](https://github.com/abdallahallham1/2.-metasploitable-vsftpd-234-lab) | Service enumeration and CVE-2011-2523 exploitation in an isolated lab | Completed |
+| [UnrealIRCd 3.2.8.1 Lab](https://github.com/abdallahallham1/metasploit-unrealircd-lab) | Nmap enumeration and Metasploit exploitation of a known backdoor | Completed |
+| [ICMP Ping – TryHackMe Lab](https://github.com/abdallahallham1/icmp-ping-thm-lab) | ICMP diagnostics and Wireshark packet analysis | Completed |
+| [OSINT Information Gathering](https://github.com/abdallahallham1/osint-information-gathering) | Maltego, DNS research, and Shodan search analysis | Completed |
+| [MITRE ATT&CK Scenario Analysis](https://github.com/abdallahallham1/mitre-attack-scenario-analysis) | Mapping attack scenarios to ATT&CK tactics and techniques | Completed |
 
----
+## Current Focus
 
-## 📈 My Learning Philosophy
+- Continue structured Red Team coursework and document each lab accurately.
+- Strengthen networking, Linux, and Windows administration fundamentals.
+- Deepen packet analysis and understand attacker behavior.
+- Build toward SOC / Blue Team skills, including Windows event analysis, detection concepts, and SIEM fundamentals.
+- Improve technical English and produce clear project reports.
 
-I believe that becoming a good cybersecurity professional requires more than learning tools and memorizing commands.
+## Learning Philosophy
 
-It requires understanding what happens behind the scenes, knowing how systems communicate, identifying weaknesses, and learning how to protect them.
+I focus on understanding how systems work, validating findings with evidence, and documenting both successful results and limitations. A lab result is only useful when its scope and outcome are described accurately.
 
-I'm committed to developing these skills one concept, one lab, and one project at a time.
+## Let's Connect
 
----
+I'm interested in cybersecurity, networking, Linux, defensive security, ethical testing, and continuous learning.
 
-## 🤝 Let's Connect
-
-I'm always interested in connecting with people passionate about:
-
-- Cybersecurity
-- Computer Networking
-- Linux & Open Source
-- Ethical Hacking
-- Programming & Technology
-
-**My goal:** Turn theoretical knowledge into practical cybersecurity skills and grow into a well-rounded security professional.
+**Goal:** Turn foundational knowledge and practical lab work into the skills needed for an entry-level cybersecurity role.
 
 ---
 
-⭐ *Always learning. Always building. Always exploring.*
+*Always learning. Always building. Always improving.*
