@@ -10,6 +10,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-abdallahallham1-181717?style=for-the-badge&logo=github)](https://github.com/abdallahallham1)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Cybersecurity-991b1b?style=for-the-badge&logo=github)](https://github.com/abdallahallham1?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abdullah-yahya-al-lahham-701816458)
 
 </div>
 
