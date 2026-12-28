@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="profile-banner.svg" width="100%" alt="Abdullah Al Lahham — Cybersecurity Portfolio" />
+</div>
+
 # Hi, I'm Abdallah Al Lahham
 
 ### Cybersecurity Student | Networking | Security Operations Foundations
