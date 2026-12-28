@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2600&pause=850&color=F87171&center=true&vCenter=true&width=850&lines=Cybersecurity+Student;Networking+%7C+Windows+%26+Linux+Labs;Packet+Analysis+%7C+Security+Research;Building+SOC+%2F+Blue+Team+Foundations" alt="Animated typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2400&pause=800&color=F87171&center=true&vCenter=true&width=900&lines=%24+whoami+%E2%86%92+Abdullah+Al+Lahham;%24+focus+%E2%86%92+Networking+%2B+Windows+%2F+Linux;%24+tools+%E2%86%92+Nmap+%7C+Wireshark+%7C+Metasploit;%24+next+%E2%86%92+SOC+%2F+Blue+Team+Foundations" alt="Animated terminal typing introduction" />
 </p>
 
 <div align="center">
@@ -14,7 +14,7 @@
 </div>
 
 
-# Hi, I'm Abdallah Al Lahham
+## About Me
 
 ### Cybersecurity Student | Networking | Security Operations Foundations
 
