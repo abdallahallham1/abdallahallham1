@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="profile-banner.svg" width="100%" alt="Abdullah Al Lahham — Cybersecurity Portfolio" />
+  <img src="https://raw.githubusercontent.com/abdallahallham1/abdallahallham1/main/profile-banner.svg" width="100%" alt="Abdullah Al Lahham — Cybersecurity Portfolio" />
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2400&pause=800&color=F87171&center=true&vCenter=true&width=900&lines=%24+whoami+%E2%86%92+Abdullah+Al+Lahham;%24+focus+%E2%86%92+Networking+%2B+Windows+%2F+Linux;%24+tools+%E2%86%92+Nmap+%7C+Wireshark+%7C+Metasploit;%24+next+%E2%86%92+SOC+%2F+Blue+Team+Foundations" alt="Animated terminal typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2400&pause=800&color=F87171&center=true&vCenter=true&width=900&lines=%24+whoami+%E2%86%92+Abdullah+Al+Lahham%3B%24+focus+%E2%86%92+Networking+%2B+Windows+%2F+Linux%3B%24+tools+%E2%86%92+Nmap+%7C+Wireshark+%7C+Metasploit%3B%24+next+%E2%86%92+SOC+%2F+Blue+Team+Foundations" alt="Animated terminal typing introduction" />
 </p>
 
 <div align="center">
