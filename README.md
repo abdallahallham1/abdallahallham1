@@ -28,8 +28,11 @@ I learn by combining structured study with hands-on labs, careful technical anal
 ## Education & Learning
 
 - **Syrian Virtual University** — Third-year student.
-- **Cyberpedia** — Cybersecurity learning program.
-- **Current learning path** — Networking, Windows and Linux fundamentals, authorized security labs, and security operations foundations.
+- **CyberPedia — Cybersecurity Training Program** — Studied networking, operating system fundamentals, and core cybersecurity concepts; continuing with practical security labs.
+- **SOC / Blue Team Learning Path** — Building defensive security foundations, with a focus on understanding network activity from a defender's perspective.
+- **Network Traffic Analysis (Ongoing)** — Using Wireshark to inspect TCP three-way handshakes, sequence and acknowledgment numbers, client ephemeral ports, and FTP control-channel exchanges and server response codes.
+- **Windows Security Fundamentals** — Exploring UAC, integrity levels, access-token concepts, and privilege boundaries through controlled Windows labs.
+- **Threat Analysis & MITRE ATT&CK** — Practicing the mapping of attack scenarios to relevant ATT&CK tactics and techniques.
 
 ## Technical Foundations
 
