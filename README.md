@@ -21,8 +21,7 @@
 
 I'm a third-year student at the **Syrian Virtual University** building practical skills in computer networking, operating systems, and cybersecurity.
 
-I learn by combining structured study with hands-on labs, careful technical analysis, and clear documentation. I am currently completing practical Red Team training while building the networking and system-administration foundations needed to progress toward **SOC / Blue Team** work.
-
+I learn through structured study, hands-on labs, technical analysis, and clear documentation. My training has included practical Red Team and penetration-testing exercises in controlled lab environments, giving me experience with offensive security concepts and attacker techniques. I am now directing my learning toward **SOC / Blue Team**, with a focus on understanding network activity from a defender's perspective and developing the foundations needed for security monitoring, investigation, and incident analysis.
 ---
 
 ## Education & Learning
