@@ -87,12 +87,12 @@ I learn through structured study, hands-on labs, technical analysis, and clear d
 
 ## Current Focus
 
-- Continue structured Red Team coursework and document each lab accurately.
-- Strengthen networking, Linux, and Windows administration fundamentals.
-- Deepen packet analysis and understand attacker behavior.
-- Build toward SOC / Blue Team skills, including Windows event analysis, detection concepts, and SIEM fundamentals.
-- Improve technical English and produce clear project reports.
-
+- **SOC / Blue Team foundations** — Developing a defensive-security mindset and learning how to monitor, interpret, and investigate security-relevant activity.
+- **Network traffic analysis** — Practicing Wireshark analysis of TCP communication, connection handshakes, sequence and acknowledgment numbers, and application-level exchanges such as FTP.
+- **Windows security and event awareness** — Strengthening Windows fundamentals, including UAC, integrity levels, access tokens, and the concepts behind security monitoring.
+- **Attacker behavior and threat analysis** — Using knowledge gained from previous Red Team and penetration-testing labs to understand attack techniques from a defender's perspective and relate them to MITRE ATT&CK.
+- **Core technical foundations** — Continuing to strengthen networking, Linux, Windows administration, and technical English.
+- **Practical documentation** — Recording lab methodology, packet evidence, findings, and limitations in clear technical reports.
 ## Learning Philosophy
 
 I focus on understanding how systems work, validating findings with evidence, and documenting both successful results and limitations. A lab result is only useful when its scope and outcome are described accurately.
